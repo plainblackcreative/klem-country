@@ -1,0 +1,6 @@
+# gftools builder: python -m gftools.builder sources/config.yaml
+sources:
+  - KlemCountry-Regular.ufo
+familyName: "Klem Country"
+buildVariable: false
+buildOTF: false

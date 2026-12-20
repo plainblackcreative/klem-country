@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <unicode hex="030C"/>
+  <anchor x="0" y="720" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-45" y="864" type="line"/>
+      <point x="-99" y="864" type="line"/>
+      <point x="-34" y="756" type="line"/>
+      <point x="34" y="756" type="line"/>
+      <point x="99" y="864" type="line"/>
+      <point x="45" y="864" type="line"/>
+      <point x="0" y="788" type="line"/>
+    </contour>
+  </outline>
+</glyph>

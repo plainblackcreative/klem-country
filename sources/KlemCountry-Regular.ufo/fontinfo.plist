@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>960</integer>
+    <key>capHeight</key>
+    <integer>720</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The Klem Country Project Authors (https://github.com/plainblackcreative/klem-country)</string>
+    <key>descender</key>
+    <integer>-260</integer>
+    <key>familyName</key>
+    <string>Klem Country</string>
+    <key>openTypeGaspRangeRecords</key>
+    <array>
+      <dict>
+        <key>rangeGaspBehavior</key>
+        <array>
+          <integer>0</integer>
+          <integer>1</integer>
+          <integer>2</integer>
+          <integer>3</integer>
+        </array>
+        <key>rangeMaxPPEM</key>
+        <integer>65535</integer>
+      </dict>
+    </array>
+    <key>openTypeHheaAscender</key>
+    <integer>960</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-260</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDescription</key>
+    <string>The lettering on Nicki's Eggs cartons, redrawn as a font. Lowercase are small capitals.</string>
+    <key>openTypeNameDesigner</key>
+    <string>PlainBlack Creative</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameManufacturer</key>
+    <string>PlainBlack Creative</string>
+    <key>openTypeNameUniqueID</key>
+    <string>1.300;KlemCountry-Regular</string>
+    <key>openTypeNameVersion</key>
+    <string>Version 1.300</string>
+    <key>openTypeOS2Selection</key>
+    <array>
+      <integer>7</integer>
+    </array>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>960</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-260</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>PBLK</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>400</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>1000</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>300</integer>
+    <key>postscriptFontName</key>
+    <string>KlemCountry-Regular</string>
+    <key>postscriptFullName</key>
+    <string>Klem Country</string>
+    <key>postscriptUnderlinePosition</key>
+    <integer>-100</integer>
+    <key>postscriptUnderlineThickness</key>
+    <integer>50</integer>
+    <key>styleMapFamilyName</key>
+    <string>Klem Country</string>
+    <key>styleMapStyleName</key>
+    <string>regular</string>
+    <key>styleName</key>
+    <string>Regular</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>300</integer>
+    <key>xHeight</key>
+    <integer>658</integer>
+  </dict>
+</plist>
